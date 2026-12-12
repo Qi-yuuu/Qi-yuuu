@@ -5,5 +5,5 @@
 
 Here are some ideas to get you started:
 
-- 📫 How to reach me: 📧 [2098594587@qq.com](mailto:2098594587@qq.com)
+- 📫 How to reach me: [2098594587@qq.com](mailto:2098594587@qq.com)
 -->
